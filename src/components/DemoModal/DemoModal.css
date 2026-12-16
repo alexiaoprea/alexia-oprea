@@ -1,0 +1,109 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(22, 22, 21, 0.4);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  padding: 1rem;
+}
+
+.modal-card {
+  background-color: var(--color-paper);
+  border: 1px solid var(--color-ink);
+  max-width: 32rem;
+  width: 100%;
+  padding: 1.5rem;
+  border-radius: var(--radius-sm);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--color-rule);
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.modal-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--color-cobalt);
+}
+
+.modal-close {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 0.25rem 0.625rem;
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-sm);
+  color: var(--color-ink);
+  transition: border-color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.modal-close:hover {
+  border-color: var(--color-ink);
+}
+
+.modal-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.875rem;
+  line-height: 1.2;
+  color: var(--color-ink);
+  margin-bottom: 0.75rem;
+}
+
+.modal-desc {
+  font-size: 0.875rem;
+  color: var(--color-ink-muted);
+  line-height: 1.625;
+  margin-bottom: 1.5rem;
+}
+
+.modal-note {
+  background-color: var(--color-paper-dark);
+  border: 1px solid var(--color-rule);
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-ink-muted);
+  margin-bottom: 1.5rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.modal-confirm {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.15s ease;
+}
+
+.modal-confirm:hover {
+  background-color: var(--color-cobalt);
+}
+
+@media (min-width: 640px) {
+  .modal-card {
+    padding: 2rem;
+  }
+}

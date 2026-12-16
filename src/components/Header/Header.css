@@ -20,6 +20,9 @@
 }
 
 .header-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
   font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.05em;
@@ -31,6 +34,15 @@
 
 .header-brand:hover {
   color: var(--color-cobalt);
+}
+
+.header-logo {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.header-brand:hover .header-logo {
+  transform: scale(1.05);
 }
 
 .header-nav {
@@ -45,11 +57,11 @@
 
 .header-link {
   color: var(--color-ink-muted);
-  transition: color 0.15s ease;
+  text-underline-offset: 4px;
 }
 
 .header-link:hover {
-  color: var(--color-ink);
+  text-decoration: underline;
 }
 
 .header-link-desktop {

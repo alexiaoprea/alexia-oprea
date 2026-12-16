@@ -1,3 +1,4 @@
+import Logo from '../Logo/Logo.jsx';
 import './Header.css';
 
 const NAV_LINKS = [
@@ -11,7 +12,8 @@ function Header() {
     <header className="header">
       <div className="header-inner">
         <a href="#" className="header-brand">
-          ALEXIA — WEB DEVELOPER
+          <Logo size={24} className="header-logo" />
+          <span>ALEXIA — WEB DEVELOPER</span>
         </a>
 
         <nav className="header-nav" aria-label="Navigazione principale">

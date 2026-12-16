@@ -80,3 +80,37 @@ a {
   max-width: var(--container-max-width);
   margin: 0 auto;
 }
+
+/* Pulsanti riutilizzabili */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.875rem 1.5rem;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-cobalt);
+}
+
+.btn-secondary {
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-cobalt);
+  color: var(--color-cobalt);
+}
